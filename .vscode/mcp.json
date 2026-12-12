@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "sentinel-mcp-viewer": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp",
+      "headers": {
+        "Authorization": "Bearer sk-viewer-demo",
+        "X-Client-App": "vscode-copilot-agent"
+      }
+    },
+    "sentinel-mcp-admin": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp",
+      "headers": {
+        "Authorization": "Bearer sk-admin-demo",
+        "X-Client-App": "vscode-copilot-agent"
+      }
+    }
+  }
+}
