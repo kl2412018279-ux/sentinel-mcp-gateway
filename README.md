@@ -32,17 +32,3 @@ flowchart LR
     RBAC --> M365
     PG & M365 --> REDACT
     REDACT -->|"Sanitized JSON"| Clients
-
-## Live Governance Proof
-
-### 1. Viewer Role — PostgreSQL RLS & Malaysian PII Redaction
-![Viewer RLS and PII Redaction](docs/01-viewer-rls-pii-redaction.png)
-
-### 2. Admin Role — Finance Access with Prompt-Injection Neutralization
-![Admin RLS and Prompt Injection Guard](docs/02-admin-rls-prompt-injection-guard.png)
-
-### 3. Two-Step Human-in-the-Loop (HITL) Payout Approval Gate
-![Two-Step HITL Approval Gate](docs/03-hitl-two-step-approval.png)
-
-### 4. Cross-Language Proof — C# / .NET 8 Streamable HTTP MCP Client
-![C# .NET 8 Cross-Language MCP Proof](docs/04-dotnet-client-proof.png)
